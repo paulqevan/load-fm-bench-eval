@@ -7,6 +7,7 @@ requires-python = ">=3.14"
 dependencies = [
     "chronos-forecasting>=3.0",
     "holidays>=0.111",
+    "lightgbm>=4.7.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "pandas>=3.1.2",
